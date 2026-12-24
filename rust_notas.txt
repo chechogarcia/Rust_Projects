@@ -1,0 +1,15 @@
+rustup update
+
+.rs
+code main
+
+rustc project.rs - compiles and creates the excecutable of a rust program (project.rs)
+
+cargo new - to create a new cargo folder for a new proyect
+Cargo.toml = File for dependencies and the package you are currently building [package] section that indicates that the following statements are coniguring a package. [dependencies] = section to list ant of the project dependencies
+
+cargo build - to build a project of a cargo directory (creates the excecutable in the \target\debug folder)
+cargo run - build and run the code
+cargo check - check compilation but do not create an excecutable
+cargo build --release = creates the excecutable in the \target\release folder with optimizations for distribution
+
